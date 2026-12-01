@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media2Pod</title>
+<meta name="description" content="Media2Pod, a personal app that turns material its owner chooses into podcasts, summaries and transcripts.">
+<style>
+  :root { --text: #1c1b1f; --muted: #5f5b66; --background: #fdfbff; --line: #e2dfe6; --link: #3f4fb5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #e6e1e9; --muted: #b0aab7; --background: #17161a; --line: #34313a; --link: #b9c3ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--text); font: 17px/1.6 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 16px 3rem; }
+  nav { color: var(--muted); font-size: 0.95rem; }
+  a { color: var(--link); }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 1.5rem 0 0.5rem; }
+  h2 { font-size: 1.2rem; margin: 1.75rem 0 0.25rem; }
+  section + section { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 0.5rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a> · <a href="#he" lang="he">עברית</a></nav>
+
+<section id="en">
+<h1>Media2Pod</h1>
+<p>Media2Pod is a personal app. Its owner uses it on their own computer and their own phone to turn material they
+choose, such as a video, a lecture, a recording or a book, into podcasts, summaries and transcripts to listen to and
+read. It is not sold, offered or given to anyone else.</p>
+
+<h2>Google Drive</h2>
+<p>When its owner connects their Google Drive, Media2Pod puts the podcasts, summaries and transcripts it makes into a
+Media2Pod folder in that Drive, and makes a link to one of them when the owner asks to share it. It asks Google only for
+access to the files it creates itself (the <code>drive.file</code> permission), never for the rest of the Drive.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+</section>
+
+<section id="he" lang="he" dir="rtl">
+<h1>Media2Pod</h1>
+<p>Media2Pod היא אפליקציה אישית. בעליה משתמש בה במחשב שלו ובטלפון שלו כדי להפוך חומר שהוא בוחר, כמו סרטון, הרצאה,
+הקלטה או ספר, לפודקאסטים, לסיכומים ולתמלילים להאזנה ולקריאה. היא אינה נמכרת, אינה מוצעת ואינה ניתנת לאף אחד אחר.</p>
+
+<h2>Google Drive</h2>
+<p>כשהבעלים מחבר את ה-Google Drive שלו, Media2Pod שומרת את הפודקאסטים, הסיכומים והתמלילים שהיא יוצרת בתיקייה
+Media2Pod ב-Drive הזה, ויוצרת קישור לאחד מהם כשהבעלים מבקש לשתף אותו. היא מבקשת מ-Google גישה רק לקבצים שהיא עצמה
+יוצרת (ההרשאה <code dir="ltr">drive.file</code>), ולעולם לא לשאר ה-Drive.</p>
+
+<p><a href="privacy.html#he">מדיניות פרטיות</a></p>
+</section>
+</main>
+</body>
+</html>
